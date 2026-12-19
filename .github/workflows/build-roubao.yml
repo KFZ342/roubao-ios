@@ -43,6 +43,7 @@ jobs:
             -destination 'generic/platform=iOS' \
             -derivedDataPath .build/CI \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            SWIFT_OPTIMIZATION_LEVEL=-Onone \
             ROUBAO_BUNDLE_ID='${{ inputs.bundle_id }}' \
             BUILTIN_VPN='${{ inputs.builtin_vpn }}' \
             build
